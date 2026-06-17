@@ -1,12 +1,11 @@
 # Patricia Batallones — Portfolio
 
-Personal portfolio website showcasing my projects, skills, and experience as a Web Developer and UI/UX Designer based in Cotabato City, Philippines.
+Personal portfolio website showcasing my projects, skills, and experience as a Web Developer and UI/UX Designer based in Davao City, Philippines.
 
 ## Live Site
 
 [patricia-batallones-portfolio.vercel.app](https://patricia-batallones-portfolio.vercel.app)
 
-> Update this link once Vercel gives you the actual URL after deploying.
 
 ## Built With
 
@@ -21,7 +20,7 @@ Personal portfolio website showcasing my projects, skills, and experience as a W
 - Smooth scroll-triggered animations
 - Working contact form with spam protection
 - Downloadable CV
-- Project showcase with live links, GitHub links, and Figma prototypes
+- Project showcase with live links and GitHub links
 
 ## Project Structure
 
@@ -53,4 +52,4 @@ npm run dev
 ## Contact
 
 Feel free to reach out via the contact form on the site, or directly at:
-pbatallones00@gmail.com
+pnybatallones@gmail.com

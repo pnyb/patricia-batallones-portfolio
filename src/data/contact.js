@@ -1,5 +1,5 @@
 const contact = {
-  email:    'pbatallones00@gmail.com',
+  email:    'pnybatallones@gmail.com',
   github:   'https://github.com/pnyb',
   facebook: '',
   linkedin: '',
