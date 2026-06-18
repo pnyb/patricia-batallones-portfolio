@@ -5,7 +5,7 @@ const education = [
     school:  'Ateneo de Davao University',
     period:  '2024',
     bullets:  [
-      'Class President 2021-2022', 'Organization: Ateneo Circle of Computer Studies Students'
+      'President\'s List / Dean\'s List', 'Class President (2021-2022)', 'Member, Ateneo Circle of Computer Studies Students (ACCSS)'
     ],
 
   },

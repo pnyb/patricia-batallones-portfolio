@@ -5,11 +5,10 @@ const experience = [
     company:  'AwesomeOS',
     period:   '2023',
     bullets:  [
-      'Provided technical support and troubleshooting for hardware, software, and network concerns.',
-      'Assisted in configuring systems and documenting setup procedures and technical processes.',
-      'Supported user onboarding activities and maintained consistent operational procedures.',
-      'Worked with system policies and security tools including Active Directory and device encryption solutions.',
-      
+      'Provided technical support and troubleshooting for hardware, software, and network issues across end-user systems.',
+      'Assisted in system configuration and documented setup procedures and technical workflows.',
+      'Supported user onboarding and ensured consistent deployment and operational processes.',
+      'Worked with Active Directory and endpoint security tools including device encryption solutions (BitLocker/VeraCrypt).',
     ],
   },
 ]

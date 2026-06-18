@@ -40,7 +40,7 @@ export default function Hero() {
             transition={{ duration: 0.5 }}
             className="label mb-5"
           >
-           IT Graduate · Frontend Developer · Web Development Enthusiast
+           IT Graduate · Web Developer
           </motion.p>
 
           <motion.div style={{ x: nameX, y: nameY }}>
